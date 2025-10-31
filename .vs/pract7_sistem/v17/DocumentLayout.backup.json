@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u043E\u0442\u0447\u0435\u0442\u044B\\pract7_sistem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8A0112D-605F-468B-BCEB-8430AB5D86C0}|pract7_sistem.vcxproj|C:\\Users\\User\\Desktop\\\u043E\u0442\u0447\u0435\u0442\u044B\\pract7_sistem\\pract7_sistem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B8A0112D-605F-468B-BCEB-8430AB5D86C0}|pract7_sistem.vcxproj|solutionrelative:pract7_sistem.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pract7_sistem.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u043E\u0442\u0447\u0435\u0442\u044B\\pract7_sistem\\pract7_sistem.cpp",
+              "RelativeDocumentMoniker": "pract7_sistem.cpp",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u043E\u0442\u0447\u0435\u0442\u044B\\pract7_sistem\\pract7_sistem.cpp",
+              "RelativeToolTip": "pract7_sistem.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAJYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-30T15:33:04.823Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
